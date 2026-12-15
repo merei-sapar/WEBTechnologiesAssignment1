@@ -1,6 +1,42 @@
 #title {
     display: flex;
+    justify-content: center;
     align-items: center;
     font-size: 1.2rem;
     font-style: bold;
+}
+.bmicalculator {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 40px;
+    border-radius: 200px;
+    min-height: 100vh;
+    margin: 0 0 24px 0;
+}
+form{
+    min-width: 1rem;
+    display: flex;
+    padding: 2rem 2rem;
+    gap: 2.3rem;
+    padding-bottom: 0rem;
+}
+#m {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem;
+}
+#kg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem;
+}
+#submit {
+    margin: 0.5rem;
+    background-color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-color: darkgray;
 }
